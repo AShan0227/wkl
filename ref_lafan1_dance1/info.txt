@@ -1,0 +1,8 @@
+motion_name: ref_lafan1_dance1_subject2_mujoco_to_isaaclab_v001
+fps: 50
+frames: 6573
+joint_count: 29
+body_count: 1
+source_file: /home/bcx/g1_dance_lab/04_gmr/outputs_pkl/gmr_lafan1_dance1_subject2.pkl
+use_zero_root_pos: False
+joint_map_json: /home/bcx/g1_dance_lab/06_sonic/custom_reference/joint_map_mujoco_to_isaaclab_29dof.json

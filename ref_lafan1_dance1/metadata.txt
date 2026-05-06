@@ -1,0 +1,7 @@
+Metadata for: ref_lafan1_dance1_subject2_mujoco_to_isaaclab_v001
+==============================
+
+Body part indexes:
+[0]
+
+Total timesteps: 6573
